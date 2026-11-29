@@ -1,5 +1,24 @@
-# Welcome to GitHub Desktop!
+# Моя страница
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+Одностраничный статический сайт (HTML + CSS), который автоматически публикуется на GitHub Pages.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## Как включить публикацию
+
+1. Запушьте изменения в ветку `main`.
+2. В репозитории откройте **Settings → Pages**.
+3. В разделе **Build and deployment → Source** выберите **GitHub Actions**.
+4. После первого запуска workflow сайт будет доступен по адресу
+   `https://<username>.github.io/<repo>/`.
+
+## Локальный просмотр
+
+Просто откройте `index.html` в браузере или запустите локальный сервер:
+
+```bash
+python3 -m http.server 3000
+```
+
+## Что менять
+
+- `index.html` — тексты, заголовки, ссылки, контакты.
+- `styles.css` — цвета (переменные в `:root`), шрифты, отступы.
