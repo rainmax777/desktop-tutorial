@@ -2,88 +2,415 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Моя страница</title>
-  <meta name="description" content="Личная страница-визитка" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Красиво в доме — дизайн интерьеров и ремонт в Пушкино и Москве</title>
+  <meta name="description" content="Студия дизайна интерьеров и ремонта: дизайн-проект от 240 ₽/м², 3–4 варианта планировки, 3D-визуализация и ремонт под ключ. Пушкино, Мытищи, Королёв, Москва." />
+  <meta name="theme-color" content="#f6f2ec" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Красиво в доме — дизайн интерьеров и ремонт" />
+  <meta property="og:description" content="Интерьер, в который хочется возвращаться. Дизайн-проект и ремонт под ключ в Пушкино, Мытищах, Королёве и Москве." />
+  <meta property="og:image" content="assets/hero.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <p class="eyebrow">Личная страница</p>
-      <h1>Привет, я — Ваше Имя</h1>
-      <p class="lead">
-        Здесь коротко о себе: чем занимаюсь, что умею и чем могу быть полезен.
-        Замените этот текст на свой.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#projects">Мои проекты</a>
-        <a class="btn btn-ghost" href="#contacts">Связаться</a>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Красиво в доме — на главную">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M6 34V15L20 5l14 10v19" fill="none" stroke="currentColor" stroke-width="1.6" />
+          <path d="M14 34V23h12v11" fill="none" stroke="currentColor" stroke-width="1.6" />
+        </svg>
+        <span class="logo-text">Красиво <em>в доме</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about">О студии</a>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Проекты</a>
+        <a href="#prices">Цены</a>
+        <a href="#process">Как работаем</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79851208044">8 985 120-80-44</a>
+        <a class="btn btn-dark btn-sm" href="#contact">Обсудить проект</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <section id="about" class="section">
-      <div class="container">
-        <h2>Обо мне</h2>
-        <p>
-          Пишу код, делаю сайты и разбираюсь с задачами, которые кажутся
-          сложными. Люблю понятные интерфейсы и аккуратные решения.
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span>Дизайн интерьеров и ремонт</p>
+        <h1>Интерьер, в который хочется <em>возвращаться</em></h1>
+        <p class="lead">
+          Продумываем пространство до того, как вы купите первую плитку:
+          планировка, свет, материалы и мебель — в одном проекте, без сюрпризов на стройке.
         </p>
-        <ul class="tags">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Git и GitHub</li>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#gallery">Смотреть проекты</a>
+          <a class="btn btn-ghost" href="#contact">Рассчитать стоимость</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>240 ₽/м²</strong><span>старт проекта</span></li>
+          <li><strong>3–4</strong><span>варианта планировки</span></li>
+          <li><strong>Онлайн</strong><span>по всей России</span></li>
         </ul>
       </div>
-    </section>
 
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <h2>Проекты</h2>
-        <div class="cards">
-          <article class="card">
-            <h3>Проект первый</h3>
-            <p>Короткое описание: что это, для кого и что получилось в итоге.</p>
-            <a href="#" class="card-link">Смотреть →</a>
-          </article>
-          <article class="card">
-            <h3>Проект второй</h3>
-            <p>Короткое описание: задача, решение и результат.</p>
-            <a href="#" class="card-link">Смотреть →</a>
-          </article>
-          <article class="card">
-            <h3>Проект третий</h3>
-            <p>Короткое описание: стек, сроки, что было интересного.</p>
-            <a href="#" class="card-link">Смотреть →</a>
-          </article>
+      <div class="hero-media">
+        <img src="assets/hero.jpg" alt="Кухня-гостиная с деревянными фасадами и островом" fetchpriority="high" />
+        <div class="hero-card">
+          <span class="hero-card-label">Пушкино · Мытищи · Королёв</span>
+          <p>Один автор ведёт проект от обмеров до последнего выключателя.</p>
         </div>
       </div>
     </section>
 
-    <section id="contacts" class="section">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Дизайн-проект</span><span>·</span>
+        <span>Планировка</span><span>·</span>
+        <span>3D-визуализация</span><span>·</span>
+        <span>Ремонт под ключ</span><span>·</span>
+        <span>Авторский надзор</span><span>·</span>
+        <span>Дизайн-проект</span><span>·</span>
+        <span>Планировка</span><span>·</span>
+        <span>3D-визуализация</span><span>·</span>
+        <span>Ремонт под ключ</span><span>·</span>
+        <span>Авторский надзор</span><span>·</span>
+      </div>
+    </div>
+
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <figure class="about-media reveal">
+          <img src="assets/about.jpg" alt="Интерьер лофта с лестницей и большими окнами" loading="lazy" />
+          <figcaption>Проект в лофт-стиле · Московская область</figcaption>
+        </figure>
+
+        <div class="about-text">
+          <p class="eyebrow"><span class="dot"></span>О студии</p>
+          <h2>Сначала — пространство.<br />Потом — вещи.</h2>
+          <p class="lead">
+            Мы не продаём красивые картинки. Мы разбираемся, как вы живёте:
+            где собираетесь за завтраком, куда ставите ёлку, сколько книг и обуви
+            должно поместиться. И только потом рисуем.
+          </p>
+          <p>
+            Каждый проект ведёт один автор — от обмеров до финальной уборки.
+            Поэтому идея не размывается по дороге между дизайнером, прорабом и магазином.
+          </p>
+
+          <dl class="facts">
+            <div><dt>5</dt><dd>форматов проекта — от эскиза до полной 3D-визуализации</dd></div>
+            <div><dt>3–4</dt><dd>варианта планировки в каждом проекте</dd></div>
+            <div><dt>7</dt><dd>городов Московской области, где мы работаем</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
       <div class="container">
-        <h2>Контакты</h2>
-        <p>Напишите мне удобным способом — отвечу быстро.</p>
-        <ul class="contacts">
-          <li><span>Почта</span><a href="mailto:you@example.com">you@example.com</a></li>
-          <li><span>GitHub</span><a href="https://github.com/" target="_blank" rel="noopener">github.com/username</a></li>
-          <li><span>Telegram</span><a href="https://t.me/" target="_blank" rel="noopener">@username</a></li>
-        </ul>
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Услуги</p>
+          <h2>От идеи до воплощения</h2>
+          <p class="section-note">Можно заказать весь путь целиком или любой этап отдельно.</p>
+        </div>
+
+        <ol class="service-list">
+          <li class="reveal">
+            <span class="service-num">01</span>
+            <h3>Дизайн-проект</h3>
+            <p>Планы, развёртки, ведомости отделки. Документ, по которому можно строить, а не спорить.</p>
+          </li>
+          <li class="reveal">
+            <span class="service-num">02</span>
+            <h3>Планировка и перепланировка</h3>
+            <p>Ищем метры там, где их не видно: в нишах, коридорах и неудачных углах.</p>
+          </li>
+          <li class="reveal">
+            <span class="service-num">03</span>
+            <h3>3D-визуализация</h3>
+            <p>Вы видите будущий интерьер до того, как оплатите плитку и мебель.</p>
+          </li>
+          <li class="reveal">
+            <span class="service-num">04</span>
+            <h3>Ремонт под ключ</h3>
+            <p>Бригада, смета и сроки. Один ответственный за результат — без «это не мы».</p>
+          </li>
+          <li class="reveal">
+            <span class="service-num">05</span>
+            <h3>Авторский надзор</h3>
+            <p>Следим, чтобы стройка не разошлась с проектом ни на сантиметр.</p>
+          </li>
+          <li class="reveal">
+            <span class="service-num">06</span>
+            <h3>Онлайн-проект</h3>
+            <p>Пришлите план БТИ и фото — вернём готовую концепцию с размерами.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Проекты</p>
+            <h2>Пространства, которые уже живут</h2>
+          </div>
+          <p class="section-note">Живые квартиры и дома: свет, дерево, камень и немного смелости.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="g-item g-wide reveal" data-full="assets/living-1-wide.jpg" data-caption="Гостиная с мягким светом и спокойной палитрой">
+            <img src="assets/living-1-wide.jpg" alt="Гостиная с диваном, креслом и картиной" loading="lazy" />
+            <figcaption>Гостиная · спокойная палитра</figcaption>
+          </figure>
+          <figure class="g-item reveal" data-full="assets/bedroom-1.jpg" data-caption="Спальня с деревянными панелями и тёплой подсветкой">
+            <img src="assets/bedroom-1.jpg" alt="Спальня с деревянными панелями за изголовьем" loading="lazy" />
+            <figcaption>Спальня · дерево и свет</figcaption>
+          </figure>
+          <figure class="g-item reveal" data-full="assets/bath-1.jpg" data-caption="Ванная с окном и видом на лес">
+            <img src="assets/bath-1.jpg" alt="Ванная комната с окном и отдельно стоящей ванной" loading="lazy" />
+            <figcaption>Ванная · вид на лес</figcaption>
+          </figure>
+          <figure class="g-item reveal" data-full="assets/living-3.jpg" data-caption="Минималистичная гостиная с телевизором на стене">
+            <img src="assets/living-3.jpg" alt="Минималистичная гостиная с телевизором и круглым столом" loading="lazy" />
+            <figcaption>Гостиная · минимализм</figcaption>
+          </figure>
+          <figure class="g-item reveal" data-full="assets/bedroom-2.jpg" data-caption="Спальня с панорамным окном">
+            <img src="assets/bedroom-2.jpg" alt="Спальня с панорамным окном и синим покрывалом" loading="lazy" />
+            <figcaption>Спальня · панорамное окно</figcaption>
+          </figure>
+          <figure class="g-item g-wide reveal" data-full="assets/kitchen-wide.jpg" data-caption="Кухня с деревянными фасадами и встроенной техникой">
+            <img src="assets/kitchen-wide.jpg" alt="Кухня с деревянными фасадами и барной стойкой" loading="lazy" />
+            <figcaption>Кухня · тёплое дерево</figcaption>
+          </figure>
+          <figure class="g-item reveal" data-full="assets/loft.jpg" data-caption="Общественная зона в лофт-стиле">
+            <img src="assets/loft.jpg" alt="Пространство в лофт-стиле с кирпичной стеной" loading="lazy" />
+            <figcaption>Лофт · кирпич и воздух</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section prices" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Цены</p>
+          <h2>Пять форматов проекта</h2>
+          <p class="section-note">Стоимость указана за квадратный метр. Точную смету считаем после обмеров.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <h3>Эскизный</h3>
+            <p class="price">240 <span>₽/м²</span></p>
+            <p class="price-desc">Эскизы, планы, общая концепция.</p>
+          </article>
+          <article class="price-card reveal">
+            <h3>Экспресс-2D</h3>
+            <p class="price">400 <span>₽/м²</span></p>
+            <p class="price-desc">Планы и размеры для стройки.</p>
+          </article>
+          <article class="price-card reveal">
+            <h3>Экономный</h3>
+            <p class="price">500 <span>₽/м²</span></p>
+            <p class="price-desc">Эскизы, планы, размеры, ч/б 3D-эскизы.</p>
+          </article>
+          <article class="price-card reveal">
+            <h3>Бизнес</h3>
+            <p class="price">750 <span>₽/м²</span></p>
+            <p class="price-desc">Всё из «Экономного» плюс 3D-графика без текстур.</p>
+          </article>
+          <article class="price-card price-card--featured reveal">
+            <span class="price-badge">Полный цикл</span>
+            <h3>Бизнес +</h3>
+            <p class="price">1500 <span>₽/м²</span></p>
+            <p class="price-desc">Эскизы, планы, размеры и полная 3D-визуализация.</p>
+          </article>
+        </div>
+
+        <p class="prices-note">
+          Гибкая система скидок: для молодожёнов, на «Экономный» проект зимой и при заказе нескольких помещений.
+        </p>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="dot"></span>Как работаем</p>
+          <h2>Пять шагов без неожиданностей</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="reveal">
+            <span class="step-num">01</span>
+            <h3>Знакомство и обмеры</h3>
+            <p>Слушаем, как вы живёте, и снимаем точные размеры.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">02</span>
+            <h3>Планировка</h3>
+            <p>3–4 варианта расстановки. Выбираем вместе, без навязывания.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">03</span>
+            <h3>Визуализация</h3>
+            <p>Свет, материалы и мебель — до последней детали.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">04</span>
+            <h3>Рабочие чертежи</h3>
+            <p>Документация для бригады: развёртки, ведомости, узлы.</p>
+          </li>
+          <li class="reveal">
+            <span class="step-num">05</span>
+            <h3>Ремонт и надзор</h3>
+            <p>Сопровождаем до финальной уборки и расстановки мебели.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section advantages">
+      <div class="container">
+        <div class="adv-grid">
+          <div class="adv-intro">
+            <p class="eyebrow"><span class="dot"></span>Почему мы</p>
+            <h2>Доступно.<br />Гибко.<br />По-человечески.</h2>
+            <p class="section-note">Работаем без пафоса и лишних согласований. Но с уважением к срокам и бюджету.</p>
+          </div>
+          <ul class="adv-list">
+            <li><h3>Доступные цены</h3><p>Начинаем с эскиза за 240 ₽/м² — чтобы вы попробовали формат без больших вложений.</p></li>
+            <li><h3>Гибкие скидки</h3><p>Молодожёнам, на зимний «Экономный» и при заказе нескольких помещений.</p></li>
+            <li><h3>Любой этап отдельно</h3><p>Нужна только планировка или только визуализация? Без проблем.</p></li>
+            <li><h3>Онлайн по всей России</h3><p>План БТИ и фото — достаточно, чтобы начать проект дистанционно.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow"><span class="dot"></span>Вопросы</p>
+          <h2>Коротко о главном</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Можно заказать только планировку?</summary>
+            <p>Да. Любой этап можно заказать отдельно: планировку, визуализацию, рабочие чертежи или надзор.</p>
+          </details>
+          <details>
+            <summary>Работаете ли вы онлайн?</summary>
+            <p>Да. Вы присылаете план БТИ с размерами и фотографии — мы предлагаем 3–4 варианта, затем формируем финальный с размерами.</p>
+          </details>
+          <details>
+            <summary>Сколько вариантов планировки я получу?</summary>
+            <p>Обычно 3–4 варианта на выбор. При необходимости количество можно увеличить.</p>
+          </details>
+          <details>
+            <summary>Сколько времени занимает проект?</summary>
+            <p>Варианты планировки готовим за 2–3 недели. Сроки полного проекта зависят от площади и количества помещений.</p>
+          </details>
+          <details>
+            <summary>Есть ли скидки?</summary>
+            <p>Да: гибкая система скидок, скидка для молодожёнов и зимняя скидка на «Экономный» проект.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <p class="eyebrow eyebrow--light"><span class="dot"></span>Контакты</p>
+          <h2>Расскажите<br />о своей квартире</h2>
+          <p class="contact-lead">
+            Позвоните или напишите — обсудим задачу, сроки и бюджет.
+            Первая консультация ни к чему не обязывает.
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span>Телефон</span>
+              <a href="tel:+79851208044">8 985 120-80-44</a>
+            </li>
+            <li>
+              <span>Почта</span>
+              <a href="mailto:krasivo-v-dome@mail.ru">krasivo-v-dome@mail.ru</a>
+            </li>
+            <li>
+              <span>География</span>
+              <p>Пушкино, Ивантеевка, Мытищи, Королёв, Сергиев Посад, Софрино, Москва</p>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="lead-form" novalidate>
+          <div class="field">
+            <label for="name">Как вас зовут</label>
+            <input id="name" name="name" type="text" placeholder="Имя" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="phone">Телефон или почта</label>
+            <input id="phone" name="phone" type="text" placeholder="+7 900 000-00-00" required autocomplete="tel" />
+          </div>
+          <div class="field">
+            <label for="message">Что нужно сделать</label>
+            <textarea id="message" name="message" rows="3" placeholder="Квартира 62 м², нужен дизайн-проект и ремонт"></textarea>
+          </div>
+          <button class="btn btn-light" type="submit">Отправить заявку</button>
+          <p class="form-hint" id="form-hint" role="status">
+            Откроется почтовая программа с готовым письмом. Или позвоните — так быстрее.
+          </p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>© <span id="year">2026</span> Ваше Имя</p>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">Красиво <em>в доме</em></span>
+        <p>Дизайн интерьеров и ремонт в Московской области.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#gallery">Проекты</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="footer-meta">
+        <a href="https://дизайн-о.рф" target="_blank" rel="noopener">дизайн-о.рф</a>
+        <p>© <span id="year">2026</span> Красиво в доме</p>
+      </div>
     </div>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть">×</button>
+    <figure>
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
