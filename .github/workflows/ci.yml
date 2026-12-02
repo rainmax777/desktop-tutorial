@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate HTML, CSS and links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate HTML, CSS and links
+        uses: anishathalye/proof-html@v2
+        with:
+          directory: .
+          check_html: true
+          check_css: true
+          check_favicon: false
+          check_opengraph: false
+          check_external_hash: false
+          enforce_https: false
