@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rainmax777.github.io/desktop-tutorial/sitemap.xml

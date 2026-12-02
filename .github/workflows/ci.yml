@@ -29,3 +29,5 @@ jobs:
           ignore_empty_alt: true
           check_external_hash: false
           enforce_https: false
+          swap_urls: |
+            {"^/desktop-tutorial/": "/", "^https://rainmax777.github.io/desktop-tutorial/": "/"}
