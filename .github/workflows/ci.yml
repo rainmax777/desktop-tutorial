@@ -29,5 +29,7 @@ jobs:
           ignore_empty_alt: true
           check_external_hash: false
           enforce_https: false
+          ignore_url_re: |
+            ^https://fonts\.(googleapis|gstatic)\.com/?$
           swap_urls: |
             {"^/desktop-tutorial/": "/", "^https://rainmax777.github.io/desktop-tutorial/": "/"}

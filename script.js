@@ -98,7 +98,7 @@
     if (!lightbox) return;
     lightbox.hidden = true;
     document.body.classList.remove("is-locked");
-    if (lightboxImg) lightboxImg.src = "";
+    if (lightboxImg) lightboxImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
     if (lastFocused && typeof lastFocused.focus === "function") {
       lastFocused.focus();
     }
